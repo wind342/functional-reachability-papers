@@ -2,13 +2,13 @@
 
 **Mian Wang** · Architecture, Constraints, and Optimization
 
-[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 257 pages
+[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 259 pages
 
 Which observations determine a new answer before training begins? How does a machine acquire the ability to give that answer? What can the resulting function tell us about the system that produced the observations?
 
 ## Where to start
 
-- [Paper 25](papers/25_What_Is_Machine_Learning.pdf) · How observations constrain a function and how two architectures learn the same rule
+- [Paper 25](papers/25_What_Is_Machine_Learning.pdf) · When observations force an answer, when training selects it and how two architectures learn the same rule
 - [Paper 06](papers/06_Functional_Reachability_Systems.pdf) · Designing the architecture, data and optimization process together
 - [Paper 19](papers/19_The_Ordered_Functional_Operator.pdf) · Predicting how a learned function changes during training
 - [Paper 20](papers/20_Neural_Representations_for_Scientific_Discovery.pdf) · Using a learned function to study a physical system
@@ -89,11 +89,13 @@ Which observations determine a new answer before training begins? How does a mac
 
 | No. | Individual PDF | Book pages |
 |---:|---|---:|
-| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 246–257 |
+| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 246–259 |
 
 ## About this edition
 
-[Paper 25](papers/25_What_Is_Machine_Learning.pdf) compares attention across three initializations in Figure 4. Section 8 tests every 16-bit input. On language B, Reach2 and a Transformer produced the same 16 equations in two paired runs after training on 16,384 examples. Figure 5 shows which inputs determine each output.
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) distinguishes answers forced by observations from answers repeatedly selected by training. Figure 4 shows all eleven functions that fit the same six observations across two architectures. All nine sign functions answer 0 and both binary PFH functions answer 1. Reach2 can give either answer. All sixteen fits gave 1.
+
+Figure 5 compares attention across three initializations. In Figure 6, Reach2 and a Transformer trained on language B yield the same sixteen equations. The comparison covers all 65,536 inputs.
 
 These are author manuscripts. Some early papers retain their original anonymous bylines. The public reading copies omit correspondence addresses and submission banners. Page ranges refer to the combined PDF. Select a part on the cover or a title in the guide to jump to it.
 
