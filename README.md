@@ -2,13 +2,13 @@
 
 **Mian Wang** · Architecture, Constraints, and Optimization
 
-[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 254 pages
+[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 257 pages
 
 Which observations determine a new answer before training begins? How does a machine acquire the ability to give that answer? What can the resulting function tell us about the system that produced the observations?
 
 ## Where to start
 
-- [Paper 25](papers/25_What_Is_Machine_Learning.pdf) · A functional definition of learning and an experiment on attention
+- [Paper 25](papers/25_What_Is_Machine_Learning.pdf) · How observations constrain a function and how two architectures learn the same rule
 - [Paper 06](papers/06_Functional_Reachability_Systems.pdf) · Designing the architecture, data and optimization process together
 - [Paper 19](papers/19_The_Ordered_Functional_Operator.pdf) · Predicting how a learned function changes during training
 - [Paper 20](papers/20_Neural_Representations_for_Scientific_Discovery.pdf) · Using a learned function to study a physical system
@@ -89,11 +89,11 @@ Which observations determine a new answer before training begins? How does a mac
 
 | No. | Individual PDF | Book pages |
 |---:|---|---:|
-| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 246–254 |
+| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 246–257 |
 
 ## About this edition
 
-[Paper 25](papers/25_What_Is_Machine_Learning.pdf) reports the attention comparison across three random initializations in Figure 4. Its references link directly to the seven earlier papers it cites in this collection.
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) compares attention across three initializations in Figure 4. Section 8 tests every 16-bit input. On language B, Reach2 and a Transformer produced the same 16 equations in two paired runs after training on 16,384 examples. Figure 5 shows which inputs determine each output.
 
 These are author manuscripts. Some early papers retain their original anonymous bylines. The public reading copies omit correspondence addresses and submission banners. Page ranges refer to the combined PDF. Select a part on the cover or a title in the guide to jump to it.
 
