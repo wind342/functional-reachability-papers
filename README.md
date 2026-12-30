@@ -97,6 +97,8 @@ Which observations determine a new answer before training begins? How does a mac
 
 Figure 5 compares attention across three initializations. In Figure 6, Reach2 and a Transformer trained on language B yield the same sixteen equations. The comparison covers all 65,536 inputs.
 
+[Paper 25 code and data](https://github.com/wind342/What-Is-Machine-Learning) · [CPU replay guide](https://github.com/wind342/What-Is-Machine-Learning/blob/paper/evidence/README.md)
+
 These are author manuscripts. Some early papers retain their original anonymous bylines. The public reading copies omit correspondence addresses and submission banners. Page ranges refer to the combined PDF. Select a part on the cover or a title in the guide to jump to it.
 
 The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.25332622) covers Papers 1–19. This edition adds Papers 20–25. [File checksums](SHA256SUMS.txt) cover the combined PDF and all 25 individual PDFs.
