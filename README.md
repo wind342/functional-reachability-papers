@@ -91,7 +91,9 @@ Which observations determine a new answer before training begins? How does a mac
 |---:|---|---:|
 | 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 246–259 |
 
-## About this edition
+## Reading edition 6
+
+[Corrections and replay instructions](CORRECTIONS.md) · Papers 4, 5, 6, 17, 23 and 24. The page ranges and experimental results are unchanged.
 
 [Paper 25](papers/25_What_Is_Machine_Learning.pdf) distinguishes answers forced by observations from answers repeatedly selected by training. Figure 4 shows all eleven functions that fit the same six observations across two architectures. All nine sign functions answer 0 and both binary PFH functions answer 1. Reach2 can give either answer. All sixteen fits gave 1.
 
