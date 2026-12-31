@@ -2,6 +2,8 @@
 
 *From Functional Reachability to Scientific Discovery*
 
+[Zenodo v3.0](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+
 [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 
 ## When does a capability appear?

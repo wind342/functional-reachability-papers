@@ -2,7 +2,7 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Mian Wang**
+**Mian Wang** · [Zenodo v3.0](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
 [**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 268 pages
 
@@ -106,5 +106,19 @@ Figure 5 compares attention across three initializations. In Figure 6, Reach2 an
 [Paper 25 code and data](https://github.com/wind342/What-Is-Machine-Learning) · [CPU replay guide](https://github.com/wind342/What-Is-Machine-Learning/blob/paper/evidence/README.md)
 
 These are author manuscripts. Some early papers retain their original anonymous bylines. The public reading copies omit correspondence addresses and submission banners. Page ranges refer to the combined PDF. Select a part on the cover or a title in the guide to jump to it.
+
+## Cite the collection
+
+```bibtex
+@book{wang2026what,
+  author    = {Wang, Mian},
+  title     = {{What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
+  publisher = {Zenodo},
+  year      = {2026},
+  version   = {3.0},
+  doi       = {10.5281/zenodo.25833388},
+  url       = {https://zenodo.org/records/25833388}
+}
+```
 
 The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.25332622) covers Papers 1–19. This edition adds Papers 20–25. [File checksums](SHA256SUMS.txt) cover the combined PDF and all 25 individual PDFs.
