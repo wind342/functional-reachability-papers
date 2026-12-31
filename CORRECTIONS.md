@@ -1,8 +1,29 @@
-# Reading edition 6
+# Author’s annotated edition 8
 
-The paper numbers, page ranges and reported measurements are unchanged. This revision clarifies three manuscripts and updates three accompanying evidence packages. The archive fingerprints below identify the separate evidence files. This reading repository contains the papers, not the underlying research archives.
+Nine [retrospective notes](NOTES.md) follow the papers they discuss. The index on page 8 links to all nine. The other changes below apply to the individual reading copies as well.
 
-## Manuscripts
+- **Paper 19, pages 1 and 6.** Equation (1) orders the linearized factors for a fixed forward relation and target. Equation (25) composes finite updates on parameters and optimizer memory.
+- **Paper 25, page 2.** Agreement among compatible functions determines an answer. Paper 6 also asks whether that answer equals the target.
+
+The remaining 23 individual PDFs are byte-identical to edition 7. All evidence packages are unchanged.
+
+## New analysis of Paper 2
+
+The note compares the direct predictions stored at all 159 evaluations with perfect training accuracy. An unseen input counts once if any two of those evaluations disagree. The count is 3,561 of 4,705. This comparison was made for the annotated edition.
+
+To reproduce the count, run `python -B tools/check_p02_decisions.py PATH_TO_ZIP` in the research workspace with `grokking_coherent_bridges_full_evidence_v5.zip`. The comparison uses archived evaluations and requires no retraining.
+
+## Reading edition 7
+
+The measurements and evidence packages carry over from edition 6. Page numbers in the guide follow the revised typesetting.
+
+- **1–3.** Paper 1 distinguishes overall accuracy from the joint criterion. Paper 2 names the modular identity used in the bridge readout. In Paper 3 the 16 length-one endpoints are supervised. The archived zero for `endpoint_pairs_in_training` applies to the longer chains.
+- **4–6.** Paper 4 distinguishes matrix approximation from performance at a given rank. Paper 5 reports which solutions training found and specifies how old routes are preserved. Paper 6 separates the reachable family, the compatible set and the trajectory. The 7,316 registered requirements and the new questions have separate scores.
+- **7–13.** The revised comparisons specify what changes in the geometry, transfer and distillation experiments. Paper 9 gives the denominator for transfer. Paper 10 identifies the histogram preserved by the permutation. The guide specifies the rank-one family in Paper 11.
+- **14–19.** Paper 14 reports excursions and residence within the observation window. Papers 15 and 17 describe the residual correlation after shuffling. Paper 16 distinguishes reversals from timing shifts. Paper 18 specifies the local linearization and replay weights. In Paper 19, Proposition 1 gives the forward implication and specifies what one trajectory identifies.
+- **20–25.** Paper 20 traces the flow calculation back to the wave intervention. The guide to Paper 22 describes the fixed exponent in the second fit. Paper 24 compares equation widths at equal voiced lengths. Papers 11, 21, 22, 23 and 25 retain their individual PDFs.
+
+## Earlier corrections retained from edition 6
 
 - [Paper 4, abstract](papers/04_LoRA_Functional_Readouts.pdf). The reported 38.93% for rank-two truncation and 98.72% for direct LoRA are medians over five seeds.
 - [Paper 6, Section 2.1](papers/06_Functional_Reachability_Systems.pdf). The prototype in Fig. 1B used 3,917 trainable parameters and three fixed-operation calls. The density sweep in Fig. 2A used 6,989 and six. The serial prototype finished ahead in three of three paired runs and reached full capability in one. The abstract's 10/10 applies to the elementwise separator. The dense separator in Fig. 1C reached 9/10.
