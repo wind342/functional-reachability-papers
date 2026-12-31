@@ -1,4 +1,6 @@
-# Functional Reachability
+# What Is Machine Learning?
+
+*From Functional Reachability to Scientific Discovery*
 
 [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 

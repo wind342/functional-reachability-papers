@@ -1,6 +1,8 @@
-# Functional Reachability
+# What Is Machine Learning?
 
-**Mian Wang** · Architecture, Constraints, and Optimization
+*From Functional Reachability to Scientific Discovery*
+
+**Mian Wang**
 
 [**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 268 pages
 
