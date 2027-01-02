@@ -2,17 +2,18 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Mian Wang** · **Reading edition 11** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+**Mian Wang** · **Reading edition 12** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
-[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 271 pages
+[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 26 papers · 10 parts · 282 pages
 
 Which observations determine a new answer before training begins? How does a machine acquire the ability to give that answer? What can the resulting function tell us about the system that produced the observations?
 
-[Paper guide](INTRODUCTION_AND_PAPER_GUIDE.md) · [Paper 25 evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
+[Paper guide](INTRODUCTION_AND_PAPER_GUIDE.md) · [Paper 25 evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) · [Paper 27 evidence v1.0.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/inference-v1.0.0/What_Is_Inference_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 
 ## Where to start
 
 - [Paper 25](papers/25_What_Is_Machine_Learning.pdf) · When observations force an answer, when training selects it and how two architectures learn the same rule
+- [Paper 27](papers/27_What_Is_Inference.pdf) · How training shapes in-context learning and chain of thought
 - [Paper 06](papers/06_Functional_Reachability_Systems.pdf) · Designing the architecture, data and optimization process together
 - [Paper 19](papers/19_The_Ordered_Functional_Operator.pdf) · Predicting how a learned function changes during training
 - [Paper 20](papers/20_Neural_Representations_for_Scientific_Discovery.pdf) · Using a learned function to study a physical system
@@ -89,13 +90,16 @@ Which observations determine a new answer before training begins? How does a mac
 | 23 | [Recursive functional extraction reveals a hierarchy of constitutive relations in cyclic plasticity](papers/23_Recursive_Extraction_in_Cyclic_Plasticity.pdf) | 226–243 |
 | 24 | [Recursive functional extraction of acoustic relations in Egyptian fruit bat vocalizations](papers/24_Egyptian_Fruit_Bat_Acoustics.pdf) | 244–252 |
 
-### X. What Is Machine Learning?
+### X. Learning and Inference
 
 | No. | Individual PDF | Book pages |
 |---:|---|---:|
 | 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 254–270 |
+| 27 | [What Is Inference?](papers/27_What_Is_Inference.pdf) | 272–282 |
 
-## Author’s annotated edition 11
+## Author’s annotated edition 12
+
+Paper 27 follows the retrospective note on page 271. Paper numbers are retained from the research series. The combined PDF keeps its original filename for existing links.
 
 [Changes and evidence replay instructions](CORRECTIONS.md)
 
@@ -121,4 +125,4 @@ These are author manuscripts. Some early papers retain their original anonymous 
 }
 ```
 
-The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.25332622) covers Papers 1–19. This edition adds Papers 20–25. [File checksums](SHA256SUMS.txt) cover the combined PDF and all 25 individual PDFs.
+The [earlier Zenodo archive](https://doi.org/10.5281/zenodo.25332622) covers Papers 1–19. This edition includes Papers 1–25 and 27, retaining their original numbers. [File checksums](SHA256SUMS.txt) cover the combined PDF and all 26 individual PDFs.

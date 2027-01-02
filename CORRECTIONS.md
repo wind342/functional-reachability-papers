@@ -1,4 +1,8 @@
-# Author’s annotated edition 11
+# Author’s annotated edition 12
+
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) opens with subtraction in the space of realizable functions. [Paper 27](papers/27_What_Is_Inference.pdf) joins Part X and develops three consequences for inference. The first 24 papers and the page numbers of all earlier papers are unchanged. [Paper 25 evidence](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) and [Paper 27 evidence](https://github.com/wind342/What-Is-Machine-Learning/releases/download/inference-v1.0.0/What_Is_Inference_Evidence.zip) remain independent of these revisions.
+
+## Author’s annotated edition 11
 
 [Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds references for WikiText-103, Adam, AdamW and integrated gradients. The Methods identify PyTorch, NumPy and Hugging Face Tokenizers. All experimental results and [evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) remain unchanged. Papers 1–24 are byte-identical to edition 10.
 
