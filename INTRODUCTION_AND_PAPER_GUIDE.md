@@ -2,7 +2,7 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Reading edition 10** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+**Reading edition 11** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
 [Paper 25 evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 

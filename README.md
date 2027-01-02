@@ -2,7 +2,7 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Mian Wang** · **Reading edition 10** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+**Mian Wang** · **Reading edition 11** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
 [**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 271 pages
 
@@ -95,7 +95,7 @@ Which observations determine a new answer before training begins? How does a mac
 |---:|---|---:|
 | 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 254–270 |
 
-## Author’s annotated edition 10
+## Author’s annotated edition 11
 
 [Changes and evidence replay instructions](CORRECTIONS.md)
 

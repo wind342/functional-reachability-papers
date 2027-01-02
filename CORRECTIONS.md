@@ -1,4 +1,8 @@
-# Author’s annotated edition 10
+# Author’s annotated edition 11
+
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds references for WikiText-103, Adam, AdamW and integrated gradients. The Methods identify PyTorch, NumPy and Hugging Face Tokenizers. All experimental results and [evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) remain unchanged. Papers 1–24 are byte-identical to edition 10.
+
+## Author’s annotated edition 10
 
 [Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds path integration and hidden-state interventions to the full-domain test of the learned equations. [Evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) includes the replay code, intervention records and frozen next-token checkpoints. Papers 1–24 are byte-identical to edition 9. Paper 25 occupies pages 254–270 and its note follows on page 271.
 
