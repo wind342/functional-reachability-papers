@@ -1,4 +1,8 @@
-# Author’s annotated edition 8
+# Author’s annotated edition 9
+
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds an exact function count, a uniform-read construction for both table orders and the WikiText-103 history interventions in Reach3. It distinguishes dynamic selection from caching. [Evidence v1.1.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.1.0/What_Is_Machine_Learning_Evidence.zip) includes the added checks. Papers 1–24 are byte-identical to edition 8. Paper 25 occupies pages 254–268 and its note follows on page 269.
+
+## Author’s annotated edition 8
 
 Nine [retrospective notes](NOTES.md) follow the papers they discuss. The index on page 8 links to all nine. The other changes below apply to the individual reading copies as well.
 

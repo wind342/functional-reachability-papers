@@ -162,7 +162,7 @@ For a sequence of steps, Eq. (25) composes the full updates in parameters and me
 
 ## 25 · What the machine finally computes
 
-[What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) · Note on page 268
+[What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) · Note on page 269
 
 I began with a change in a single answer. The last experiment lets us ask a stronger question. Can we write down the decision function of a trained machine on every possible input?
 
@@ -178,4 +178,4 @@ For language B, the 4,096 examples already fixed the rule among affine maps. Two
 
 With 16,384 examples, successful runs of both architectures implemented the same sixteen decision equations for B. We could check each equation on the entire domain. Training one symbol at a time had produced a machine that computes the law.
 
-[The multiplication table](papers/02_Grokking_and_Coherent_Bridges.pdf) (Paper 2, p. 10) · [Recovered equations](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 10) · [Exact runs, Table 2](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 11)
+[The multiplication table](papers/02_Grokking_and_Coherent_Bridges.pdf) (Paper 2, p. 10) · [Recovered equations](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 11) · [Exact runs, Table 2](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 12)

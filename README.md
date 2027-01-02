@@ -2,13 +2,13 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Mian Wang** · [Zenodo v3.0](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+**Mian Wang** · **Reading edition 9** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
-[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 268 pages
+[**Read the complete collection**](Functional_Reachability_25_Papers.pdf) · 25 papers · 10 parts · 269 pages
 
 Which observations determine a new answer before training begins? How does a machine acquire the ability to give that answer? What can the resulting function tell us about the system that produced the observations?
 
-[Paper guide](INTRODUCTION_AND_PAPER_GUIDE.md) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
+[Paper guide](INTRODUCTION_AND_PAPER_GUIDE.md) · [Paper 25 evidence v1.1.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.1.0/What_Is_Machine_Learning_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 
 ## Where to start
 
@@ -93,21 +93,21 @@ Which observations determine a new answer before training begins? How does a mac
 
 | No. | Individual PDF | Book pages |
 |---:|---|---:|
-| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 254–267 |
+| 25 | [What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) | 254–268 |
 
-## Author’s annotated edition 8
+## Author’s annotated edition 9
 
 [Changes and evidence replay instructions](CORRECTIONS.md)
 
 [Paper 25](papers/25_What_Is_Machine_Learning.pdf) distinguishes answers forced by observations from answers repeatedly selected by training. Figure 4 shows all eleven functions that fit the same six observations across two architectures. All nine sign functions answer 0 and both binary PFH functions answer 1. Reach2 can give either answer. All sixteen fits gave 1.
 
-Figure 5 compares attention across three initializations. In Figure 6, Reach2 and a Transformer trained on language B yield the same sixteen equations. The comparison covers all 65,536 inputs.
+The revised Paper 25 counts which functions a dynamic read adds and tests how Reach3 uses earlier text on WikiText-103. In Figure 6, Reach2 and a Transformer trained on language B yield the same sixteen equations. The comparison covers all 65,536 inputs.
 
 [Paper 25 code and data](https://github.com/wind342/What-Is-Machine-Learning) · [CPU replay guide](https://github.com/wind342/What-Is-Machine-Learning/blob/paper/evidence/README.md)
 
 These are author manuscripts. Some early papers retain their original anonymous bylines. The public reading copies omit correspondence addresses and submission banners. Page ranges refer to the combined PDF. Select a part on the cover or a title in the guide to jump to it.
 
-## Cite the collection
+## Cite the archived eighth edition
 
 ```bibtex
 @book{wang2026what,
