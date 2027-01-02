@@ -1,4 +1,8 @@
-# Author’s annotated edition 9
+# Author’s annotated edition 10
+
+[Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds path integration and hidden-state interventions to the full-domain test of the learned equations. [Evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) includes the replay code, intervention records and frozen next-token checkpoints. Papers 1–24 are byte-identical to edition 9. Paper 25 occupies pages 254–270 and its note follows on page 271.
+
+## Author’s annotated edition 9
 
 [Paper 25](papers/25_What_Is_Machine_Learning.pdf) adds an exact function count, a uniform-read construction for both table orders and the WikiText-103 history interventions in Reach3. It distinguishes dynamic selection from caching. [Evidence v1.1.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.1.0/What_Is_Machine_Learning_Evidence.zip) includes the added checks. Papers 1–24 are byte-identical to edition 8. Paper 25 occupies pages 254–268 and its note follows on page 269.
 

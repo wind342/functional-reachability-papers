@@ -2,9 +2,9 @@
 
 *From Functional Reachability to Scientific Discovery*
 
-**Reading edition 9** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+**Reading edition 10** · [Edition 8 on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
-[Paper 25 evidence v1.1.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.1.0/What_Is_Machine_Learning_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
+[Paper 25 evidence v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) · [Nine retrospective notes](NOTES.md) · [Edition history](CORRECTIONS.md) · Note index on page 8
 
 ## When does a capability appear?
 
@@ -180,6 +180,6 @@ PDF pages 244–252.
 
 ### [25. What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf)
 
-Six observations force opposite answers in two architectures and leave both answers possible in a third. In a separate task, Reach2 and a Transformer learn the same rule across all 65,536 inputs.
+Six observations force opposite answers in two architectures and leave both answers possible in a third. In a separate task, Reach2 and a Transformer learn the same rule across all 65,536 inputs. Reversing a hidden interaction switches the first answer on every input in four matched models.
 
-PDF pages 254–268. Author’s note on page 269.
+PDF pages 254–270. Author’s note on page 271.

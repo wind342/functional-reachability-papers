@@ -162,7 +162,7 @@ For a sequence of steps, Eq. (25) composes the full updates in parameters and me
 
 ## 25 · What the machine finally computes
 
-[What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) · Note on page 269
+[What Is Machine Learning?](papers/25_What_Is_Machine_Learning.pdf) · Note on page 271
 
 I began with a change in a single answer. The last experiment lets us ask a stronger question. Can we write down the decision function of a trained machine on every possible input?
 
@@ -176,6 +176,6 @@ Each entry counts runs that generated all sixteen symbols correctly on every one
 
 For language B, the 4,096 examples already fixed the rule among affine maps. Two Transformers that fitted those examples disagreed on 70 unseen prompts. The same distinction appeared in Paper 2 between the rank-one product table and the answers the network gave directly.
 
-With 16,384 examples, successful runs of both architectures implemented the same sixteen decision equations for B. We could check each equation on the entire domain. Training one symbol at a time had produced a machine that computes the law.
+The two architectures learned the same sixteen equations. For the first answer in B, I held the prompt fixed and reversed the interaction of bits 1 and 11 at one hidden position. At an early site no answer changed. At a later site every answer changed in all four models.
 
-[The multiplication table](papers/02_Grokking_and_Coherent_Bridges.pdf) (Paper 2, p. 10) · [Recovered equations](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 11) · [Exact runs, Table 2](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 12)
+[The multiplication table](papers/02_Grokking_and_Coherent_Bridges.pdf) (Paper 2, p. 10) · [Recovered equations](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 11) · [Internal test, Table 3](papers/25_What_Is_Machine_Learning.pdf) (Paper 25, p. 13)
